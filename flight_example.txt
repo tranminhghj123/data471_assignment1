@@ -1,0 +1,7 @@
+file_version: 001
+producer_airline: WS
+flight_id: 001, 002, 003, 004, 005, 006 
+tail_id: C-FABC, C-GXYZ, C-FZJK, C-FZJH, C-FZJC, C-FZJL,
+original_iata: YYC, YYC, YYC, YYC, YYC, YYC
+destination_iata: YVR, YWG, YOW, YOW, YOW, YOW
+utc: 2025-09-16T10:50:00Z, 2025-09-16T10:50:00Z, 2025-09-16T10:50:00Z, 2025-09-16T10:50:00Z, 2025-09-16T10:50:00Z, 2025-09-16T10:50:00Z
